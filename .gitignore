@@ -1,0 +1,90 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+*.env
+credentials.json
+secrets.json
+secrets.yaml
+secrets.yml
+api_keys.txt
+
+# Cache and temp files
+*.cache
+cache/
+temp/
+tmp/
+*.tmp
+*.log
+logs/
+
+# Output data (user-generated content)
+output_data/*
+!output_data/.gitkeep
+
+# Config files with user data (keep structure, ignore content)
+config/location_cache.json
+config/user_preferences.json
+config/*.cache
+
+# Test coverage
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Model files (if downloaded)
+*.pkl
+*.h5
+*.model
+models/
+
+# Streamlit
+.streamlit/
+
+# FastAPI/uvicorn
+*.pid

@@ -1,0 +1,7 @@
+# Example custom search queries
+# One query per line
+# These will be used when running with --use-input-queries flag
+
+artificial intelligence news
+machine learning updates
+tech industry news

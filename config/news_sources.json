@@ -1,0 +1,102 @@
+{
+  "default": [
+    {
+      "name": "General News",
+      "query": "latest news",
+      "category": "general"
+    },
+    {
+      "name": "Technology News",
+      "query": "latest technology news",
+      "category": "technology"
+    },
+    {
+      "name": "Business News",
+      "query": "latest business news",
+      "category": "business"
+    },
+    {
+      "name": "Sports News",
+      "query": "latest sports news",
+      "category": "sports"
+    },
+    {
+      "name": "Health News",
+      "query": "latest health news",
+      "category": "health"
+    },
+    {
+      "name": "Politics News",
+      "query": "latest politics news",
+      "category": "politics"
+    },
+    {
+      "name": "Entertainment News",
+      "query": "latest entertainment news",
+      "category": "entertainment"
+    },
+    {
+      "name": "Education News",
+      "query": "latest education news",
+      "category": "education"
+    }
+  ],
+  "new_york": [
+    {
+      "name": "NY Times Local",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml",
+      "category": "general"
+    },
+    {
+      "name": "NY1 News",
+      "url": "https://www.ny1.com/services/feeds/rss/",
+      "category": "local"
+    },
+    {
+      "name": "Gothamist",
+      "url": "https://gothamist.com/feed",
+      "category": "local"
+    }
+  ],
+  "san_francisco": [
+    {
+      "name": "SF Chronicle",
+      "url": "https://www.sfchronicle.com/feed/feed.xml",
+      "category": "general"
+    },
+    {
+      "name": "SF Gate",
+      "url": "https://www.sfgate.com/feed/feed.xml",
+      "category": "local"
+    },
+    {
+      "name": "Mission Local",
+      "url": "https://missionlocal.org/feed/",
+      "category": "local"
+    }
+  ],
+  "los_angeles": [
+    {
+      "name": "LA Times",
+      "url": "https://www.latimes.com/rss.xml",
+      "category": "general"
+    },
+    {
+      "name": "LAist",
+      "url": "https://laist.com/feed/",
+      "category": "local"
+    }
+  ],
+  "chicago": [
+    {
+      "name": "Chicago Tribune",
+      "url": "https://www.chicagotribune.com/feed/",
+      "category": "general"
+    },
+    {
+      "name": "Block Club Chicago",
+      "url": "https://blockclubchicago.org/feed/",
+      "category": "local"
+    }
+  ]
+}
