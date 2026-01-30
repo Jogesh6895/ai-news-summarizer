@@ -24,7 +24,7 @@ The News Summarizer fetches local and global news articles using DuckDuckGo sear
 ## Project Structure
 
 ```
-new_implementation/
+ai_news_summarizer/
 ├── main.py              # Entry point with mode switching
 ├── cli.py               # Command-line interface
 ├── web_app.py           # Streamlit web application
@@ -32,8 +32,7 @@ new_implementation/
 ├── config/
 │   ├── __init__.py
 │   ├── settings.py      # Configuration management
-│   ├── news_sources.json    # News source definitions
-│   └── user_preferences.json # Default preferences
+│   └── news_sources.json    # News source definitions
 ├── core/
 │   ├── __init__.py
 │   ├── news_fetcher.py  # DuckDuckGo news fetching
@@ -45,9 +44,11 @@ new_implementation/
 │   ├── file_handler.py  # Input/output operations
 │   └── logger.py        # Logging configuration
 ├── input_data/          # Custom query files
-├── output_data/         # Output files (auto-created)
+│   ├── queries.json
+│   └── queries.txt
 ├── requirements.txt     # Python dependencies
 ├── .gitignore          # Git ignore rules
+├── LICENSE
 ├── README.md           # This file
 └── AGENTS.md           # Guide for AI assistants
 ```
@@ -64,7 +65,7 @@ new_implementation/
 ### 1. Clone and Navigate
 
 ```bash
-cd new_implementation
+cd ai_news_summarizer
 ```
 
 ### 2. Create Virtual Environment
