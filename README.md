@@ -2,8 +2,14 @@
 
 A modular, multi-interface news aggregation and summarization application powered by AI.
 
-[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python](https://img.shields.io/badge/Python-3.8+-green)](https://www.python.org/)
+[![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
+[![Open Source](https://img.shields.io/badge/Open%20Source-%E2%9D%A4-brightgreen)](#-contributing)
+[![Ollama](https://img.shields.io/badge/Ollama-AI%20Summaries-purple)](https://ollama.ai/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-REST%20API-teal)](https://fastapi.tiangolo.com/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-red)](https://streamlit.io/)
+[![DuckDuckGo](https://img.shields.io/badge/DuckDuckGo-News%20Search-orange)](https://duckduckgo.com/)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-blueviolet)](#contributing)
 
 ## Overview
 
